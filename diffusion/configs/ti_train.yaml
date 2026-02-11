@@ -1,0 +1,26 @@
+training:
+  learnable_property: object
+  img_size: 512
+  center_crop: false
+  flip_probability: 0.5
+  train_batch_size: 1
+  epochs: 1000
+  learning_rate: 0.0001
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_weight_decay: 0.01
+  adam_epsilon: 0.00000001
+  log_embed_frequency: 500
+  log_image_frequency: -1
+  warmup_steps: 0
+
+prior:
+  cf_scale: 4.0
+  steps: "5"
+  negative_prompt: ""
+
+model:
+  version: "2.1"
+  use_fp16: true
+  device: cuda:0
+  cache_root: /tmp/kandinsky2

@@ -1,0 +1,23 @@
+inference:
+  height: 512
+  width: 512
+  num_steps: 100
+  guidance_scale: 7.0
+  sampler: ddim_sampler
+  batch_size: 1
+  seed: 42
+
+prior:
+  cf_scale: 4.0
+  steps: "25"
+  negative_prompt: ""
+
+decoder:
+  negative_prompt: ""
+
+model:
+  version: "2.1"
+  task_type: inpainting
+  use_fp16: true
+  device: cuda:0
+  cache_root: /tmp/kandinsky2
